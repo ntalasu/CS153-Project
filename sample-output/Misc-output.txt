@@ -1,0 +1,46 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/Misc.br
+001 quandale dingle Misc:
+002 tim cheese java.util.*
+003 
+004 tung tung sahur:
+005     yo gurt("tabs\tand \"quotes\"")
+006     bet dabloons i is giving 0
+007     tralalero tralala (i mogged by 3):
+008         bet dabloons j is giving 0
+009         tralalero tralala (1 == 1):
+010             six (j lowk mogging i): ohio fade
+011             j is giving j + 1
+012         fade
+013         yo gurt("i", i, "j", j)
+014         i is giving i + 1
+015     fade
+016     yo gurt(john pork fib(15))
+017     skibidi
+018     yo gurt("unreachable after skibidi")
+019 fade
+020 
+021 rizz dabloons fib(dabloons n):
+022     six (n mogged by 2): yeet n fade
+023     yeet john pork fib(n - 1) + john pork fib(n - 2)
+024 fade
+025 
+026 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "Misc.j" created.
+
+$ java -jar lib/jasmin.jar Misc.j
+Generated: Misc.class
+
+$ java Misc
+tabs	and "quotes"
+i 0 j 0
+i 1 j 1
+i 2 j 2
+610
+(exit code 0)

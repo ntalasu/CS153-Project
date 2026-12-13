@@ -1,0 +1,57 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/TypeErrors.br
+001 quandale dingle TypeErrors:
+002 rizz sigma nothing():
+003     yeet 5
+004 fade
+005 rizz dabloons add(dabloons a, dabloons b):
+006     yeet "oops"
+007 fade
+008 tung tung sahur:
+009     bet dabloons x is giving "hello"
+010     bet chat s is giving 5
+011     24k gold labubu dabloons MAX is giving 10
+012     MAX is giving 11
+013     y is giving 3
+014     bet dabloons x
+015     six (x): yo gurt("x") fade
+016     yo gurt(s aura farm 2)
+017     yo gurt(s + 1)
+018     yo gurt(john pork add(1))
+019     yo gurt(john pork add(1, "two"))
+020     yo gurt(john pork nothing())
+021     john pork ghost(1)
+022     ohio
+023     yo gurt(s mogging 1)
+024     yeet 3
+025 fade
+026 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+
+===== SEMANTIC ERRORS =====
+
+Line Message                                  Found near
+---- -------                                  ----------
+003  sigma function can't yeet a value        "yeet5"
+006  Invalid function return type             ""oops""
+009  Incompatible assignment                  ""hello""
+010  Incompatible assignment                  "5"
+012  Can't reassign a 24k gold labubu         "MAX"
+013  Undeclared identifier                    "y"
+014  Redeclared identifier                    "x"
+015  Datatype must be boolean                 "x"
+016  Datatype must be integer                 "saura farm2"
+017  Mismatched datatype                      "s+1"
+018  Invalid number of arguments              "john porkadd(1)"
+019  Mismatched datatype                      ""two""
+020  sigma function has no value              "john porknothing()"
+021  Undeclared identifier                    "ghost"
+022  ohio/tonka jahari outside a loop         "ohio"
+023  Incompatible comparison                  "smogging1"
+024  sigma function can't yeet a value        "yeet3"
+
+There were 17 semantic errors.
+Object file not created or modified.

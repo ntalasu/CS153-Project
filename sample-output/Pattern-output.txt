@@ -1,0 +1,38 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/Pattern.br
+001 quandale dingle Pattern:
+002 
+003 rizz chat repeat(chat s, dabloons times):
+004     bet chat out is giving ""
+005     ballerina cappuccina (bet dabloons i is giving 0; i mogged by times; i is giving i aura gain 1):
+006         out is giving out aura gain s
+007     fade
+008     yeet out
+009 fade
+010 
+011 tung tung sahur:
+012     24k gold labubu dabloons ROWS is giving 5
+013     ballerina cappuccina (bet dabloons r is giving 1; r lowk mogged by ROWS; r is giving r aura gain 1):
+014         yo gurt(john pork repeat(" ", ROWS aura loss r) aura gain john pork repeat("*", 2 aura farm r aura loss 1))
+015     fade
+016 fade
+017 
+018 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "Pattern.j" created.
+
+$ java -jar lib/jasmin.jar Pattern.j
+Generated: Pattern.class
+
+$ java Pattern
+    *
+   ***
+  *****
+ *******
+*********
+(exit code 0)

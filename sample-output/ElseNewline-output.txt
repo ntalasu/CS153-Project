@@ -1,0 +1,27 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/ElseNewline.br
+001 quandale dingle ElseNewline:
+002 tung tung sahur:
+003     bet dabloons x is giving 1
+004     six (x no cap 1):
+005         yo gurt("one")
+006     fade
+007     seven:
+008         yo gurt("other")
+009     fade
+010 fade
+011 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "ElseNewline.j" created.
+
+$ java -jar lib/jasmin.jar ElseNewline.j
+Generated: ElseNewline.class
+
+$ java ElseNewline
+one
+(exit code 0)

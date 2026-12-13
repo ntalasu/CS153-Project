@@ -1,0 +1,33 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/SyntaxErrors.br
+001 quandale dingle SyntaxErrors:
+002 mewing every bad line below is reported, and parsing keeps going after each one
+003 tung tung sahur:
+004     bet dabloons x is giving 5 +
+005     bet dabloons y is giving (3 * 4
+006     x is giving giving 7
+007     six (x > 2: yo gurt("big") fade
+008     bet dabloons z = 3 $ 4
+009     tralalero tralala (x > 0)
+010         x = x - 1
+011     fade
+012     yo gurt("still here")
+013     yo gurt(x
+014 fade
+015 thank you thank you thank you
+
+PASS 1 Syntax:
+
+===== SYNTAX ERRORS =====
+
+Line Message                            
+---- -------                            
+004  mismatched input end of line expecting {JOHN_PORK, '+', '-', '(', INTEGER, STRING, IDENTIFIER}
+005  missing ')' at end of line         
+006  extraneous input '7' expecting {'fade', ';', NEWLINE}
+007  missing ')' at ':'                 
+008  token recognition error at: '$'    
+008  extraneous input '4' expecting {'fade', ';', NEWLINE}
+009  missing ':' at end of line         
+013  missing ')' at end of line         
+
+There were 8 syntax errors.

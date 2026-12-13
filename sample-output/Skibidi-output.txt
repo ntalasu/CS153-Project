@@ -1,0 +1,26 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/Skibidi.br
+001 quandale dingle Skibidi:
+002 rizz dabloons noYeet(dabloons x):
+003     six (x mogging 0): yeet x fade
+004 fade
+005 tung tung sahur:
+006     yo gurt(john pork noYeet(5))
+007     yo gurt(john pork noYeet(-1))
+008 fade
+009 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "Skibidi.j" created.
+
+$ java -jar lib/jasmin.jar Skibidi.j
+Generated: Skibidi.class
+
+$ java Skibidi
+5
+sussy baka! (runtime error) sussy baka: function noYeet ended without a yeet
+(exit code 1)

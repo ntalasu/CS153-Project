@@ -2,3 +2,6 @@ build/
 *.class
 *.j
 .DS_Store
+
+# keep the submitted sample output
+!sample-output/*.j

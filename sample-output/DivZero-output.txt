@@ -1,0 +1,27 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/DivZero.br
+001 quandale dingle DivZero:
+002 rizz dabloons half(dabloons x):
+003     yeet 10 chopped cheese x
+004 fade
+005 tung tung sahur:
+006     yo gurt("before")
+007     yo gurt(john pork half(0))
+008     yo gurt("never printed")
+009 fade
+010 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "DivZero.j" created.
+
+$ java -jar lib/jasmin.jar DivZero.j
+Generated: DivZero.class
+
+$ java DivZero
+before
+chopped cheese! (runtime error: division by zero)
+(exit code 1)
