@@ -1,0 +1,48 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/Digits.br
+001 quandale dingle Digits:
+002 
+003 rizz dabloons reverse(dabloons n):
+004     bet dabloons result is giving 0
+005     tralalero tralala (n mogging 0):
+006         result is giving result aura farm 10 aura gain (n aura loss (n chopped cheese 10) aura farm 10)
+007         n is giving n chopped cheese 10
+008     fade
+009     yeet result
+010 fade
+011 
+012 rizz dabloons digitSum(dabloons n):
+013     six (n mogged by 10): yeet n fade
+014     yeet (n aura loss (n chopped cheese 10) aura farm 10) aura gain john pork digitSum(n chopped cheese 10)
+015 fade
+016 
+017 rizz chat vibeCheck(dabloons n):
+018     six (john pork reverse(n) no cap n): yeet "palindrome, no cap" fade
+019     yeet "not a palindrome"
+020 fade
+021 
+022 tung tung sahur:
+023     yo gurt(1234, "reversed is", john pork reverse(1234))
+024     yo gurt("digit sum of 9876 is", john pork digitSum(9876))
+025     yo gurt(12321, "is", john pork vibeCheck(12321))
+026     yo gurt(67, "is", john pork vibeCheck(67))
+027 fade
+028 
+029 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "Digits.j" created.
+
+$ java -jar lib/jasmin.jar Digits.j
+Generated: Digits.class
+
+$ java Digits
+1234 reversed is 4321
+digit sum of 9876 is 30
+12321 is palindrome, no cap
+67 is not a palindrome
+(exit code 0)

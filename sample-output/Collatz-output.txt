@@ -1,0 +1,46 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/Collatz.br
+001 quandale dingle Collatz:
+002 
+003 rizz dabloons steps(dabloons n):
+004     bet dabloons count is giving 0
+005     tralalero tralala (n cap 1):
+006         six (n aura loss (n chopped cheese 2) aura farm 2 no cap 0):
+007             n is giving n chopped cheese 2
+008         fade
+009         seven:
+010             n is giving 3 aura farm n aura gain 1
+011         fade
+012         count is giving count aura gain 1
+013     fade
+014     yeet count
+015 fade
+016 
+017 tung tung sahur:
+018     bet dabloons best is giving 1
+019     bet dabloons bestSteps is giving 0
+020     ballerina cappuccina (bet dabloons n is giving 1; n lowk mogged by 30; n is giving n aura gain 1):
+021         bet dabloons s is giving john pork steps(n)
+022         six (s mogging bestSteps):
+023             best is giving n
+024             bestSteps is giving s
+025         fade
+026     fade
+027     yo gurt("longest chain under 30 starts at", best, "with", bestSteps, "steps")
+028 fade
+029 
+030 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "Collatz.j" created.
+
+$ java -jar lib/jasmin.jar Collatz.j
+Generated: Collatz.class
+
+$ java Collatz
+longest chain under 30 starts at 27 with 111 steps
+(exit code 0)

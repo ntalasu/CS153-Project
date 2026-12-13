@@ -39,6 +39,19 @@ java Factorial
 
 The compiler prints a source listing, then runs its passes. The `.j` file is named after the program (the name after `quandale dingle`) and is written to the current directory. If there are syntax or semantic errors, they are all listed and no `.j` file is written.
 
+## Run every sample at once
+
+```bash
+./run_all.sh
+```
+
+This builds the compiler, then compiles, assembles and runs every program in `examples/`. Results go in `sample-output/`:
+
+- `<Name>.j`: the generated Jasmin object code
+- `<Name>-output.txt`: the compiler output and the program's runtime output
+
+`sample-output/` is already included in this submission, so you can read the generated code and output without building anything.
+
 ## Example programs
 
 | File | What it shows |

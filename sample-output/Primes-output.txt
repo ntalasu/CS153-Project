@@ -1,0 +1,57 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/Primes.br
+001 quandale dingle Primes:
+002 
+003 mewing 1 means prime, 0 means not prime (there is no boolean type)
+004 rizz dabloons isPrime(dabloons n):
+005     six (n mogged by 2): yeet 0 fade
+006     ballerina cappuccina (bet dabloons d is giving 2; d aura farm d lowk mogged by n; d is giving d aura gain 1):
+007         six (n aura loss (n chopped cheese d) aura farm d no cap 0):
+008             yeet 0
+009         fade
+010     fade
+011     yeet 1
+012 fade
+013 
+014 tung tung sahur:
+015     24k gold labubu dabloons LIMIT is giving 50
+016     bet dabloons count is giving 0
+017 
+018     ballerina cappuccina (bet dabloons n is giving 2; n mogged by LIMIT; n is giving n aura gain 1):
+019         six (john pork isPrime(n) cap 1): tonka jahari fade
+020         count is giving count aura gain 1
+021         yo gurt("prime:", n)
+022     fade
+023     yo gurt("found", count, "primes under", LIMIT)
+024 fade
+025 
+026 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "Primes.j" created.
+
+$ java -jar lib/jasmin.jar Primes.j
+Generated: Primes.class
+
+$ java Primes
+prime: 2
+prime: 3
+prime: 5
+prime: 7
+prime: 11
+prime: 13
+prime: 17
+prime: 19
+prime: 23
+prime: 29
+prime: 31
+prime: 37
+prime: 41
+prime: 43
+prime: 47
+found 15 primes under 50
+(exit code 0)

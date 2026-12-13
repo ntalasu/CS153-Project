@@ -24,6 +24,13 @@ public class Brainrot
     public static void main(String[] args) throws Exception 
     {
         BackendMode.mode = EXECUTOR;
+
+        if (args.length < 2)
+        {
+            System.out.println("Usage: java Brainrot -compile <sourcefile>");
+            System.exit(-1);
+        }
+
         String option = args[0];
         
         if      (option.equals("-convert")) BackendMode.mode = CONVERTER;
@@ -35,6 +42,7 @@ public class Brainrot
             System.out.println("ERROR: Invalid option.");
             System.out.println(
                     "   option: -convert, -execute, -debug, or -compile");
+            System.exit(-1);
         }
 
         String sourceFileName = args[1];

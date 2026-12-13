@@ -1,0 +1,46 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/PassByValue.br
+001 quandale dingle PassByValue:
+002 
+003 mewing the parameter is a copy, so changing it here can't touch the caller's variable
+004 rizz sigma glowUp(dabloons aura, chat name):
+005     aura is giving aura aura gain 1000
+006     name is giving name aura gain " (glowed up)"
+007     yo gurt("inside glowUp:", name, "has", aura, "aura")
+008     yeet
+009 fade
+010 
+011 rizz dabloons doubled(dabloons n):
+012     n is giving n aura farm 2
+013     yeet n
+014 fade
+015 
+016 tung tung sahur:
+017     bet dabloons aura is giving 67
+018     bet chat name is giving "quandale"
+019 
+020     john pork glowUp(aura, name)
+021     yo gurt("after glowUp:", name, "has", aura, "aura")
+022 
+023     mewing to keep a change, return it and assign it
+024     aura is giving john pork doubled(aura)
+025     yo gurt("after doubled:", aura)
+026 fade
+027 
+028 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "PassByValue.j" created.
+
+$ java -jar lib/jasmin.jar PassByValue.j
+Generated: PassByValue.class
+
+$ java PassByValue
+inside glowUp: quandale (glowed up) has 1067 aura
+after glowUp: quandale has 67 aura
+after doubled: 134
+(exit code 0)

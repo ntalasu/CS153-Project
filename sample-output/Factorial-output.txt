@@ -1,0 +1,92 @@
+$ java -cp build:lib/antlr-4.13.2-complete.jar Brainrot -compile examples/Factorial.br
+001 quandale dingle Factorial:
+002 
+003 mewing recursive factorial, called before it's declared below
+004 rizz dabloons fact(dabloons n):
+005     six (n lowk mogged by 1):
+006         yeet 1
+007     fade
+008     yeet n aura farm john pork fact(n aura loss 1)
+009 fade
+010 
+011 rizz chat greet(chat name, dabloons times):
+012     bet chat result is giving ""
+013     bet dabloons i is giving 0
+014     tralalero tralala (i mogged by times):
+015         result is giving result aura gain "hey " aura gain name aura gain "! "
+016         i is giving i + 1
+017     fade
+018     yeet result
+019 fade
+020 
+021 rizz sigma shout(chat msg):
+022     yo gurt("SHOUT:", msg)
+023     yeet
+024 fade
+025 
+026 tung tung sahur:
+027     24k gold labubu dabloons MAX is giving 6
+028     bet dabloons k is giving 1
+029     tralalero tralala (k lowk mogged by MAX):
+030         yo gurt(k, "! =", john pork fact(k))
+031         k is giving k aura gain 1
+032     fade
+033 
+034     mewing precedence: 2 + 3 * 4 = 14, (2 + 3) * 4 = 20, 20 / 3 = 6
+035     yo gurt(2 + 3 aura farm 4, (2 aura gain 3) * 4, 20 chopped cheese 3, -5 + 2)
+036 
+037     mewing if / else if / else
+038     bet dabloons score is giving 75
+039     six (score lowk mogging 90): yo gurt("A") fade seven six (score lowk mogging 70): yo gurt("C or B") fade seven: yo gurt("F") fade
+040 
+041     mewing for loop with continue and break
+042     ballerina cappuccina (bet dabloons j is giving 0; j mogged by 10; j is giving j + 1):
+043         six (j == 2): tonka jahari fade
+044         six (j no cap 5): ohio fade
+045         yo gurt("j =", j)
+046     fade
+047 
+048     mewing chats
+049     bet chat a is giving "apple"
+050     bet chat b
+051     b is giving "banana"
+052     yo gurt(a aura gain b, a no cap "apple", a cap b, a mogged by b)
+053     yo gurt(john pork greet("chat", 2))
+054     john pork shout("tralalero")
+055     john pork fact(3)
+056     yo gurt()
+057     yo gurt("done", 3 mogging 2)
+058 fade
+059 
+060 thank you thank you thank you
+
+PASS 1 Syntax:
+There were no syntax errors.
+
+PASS 2 Semantics:
+There were no semantic errors.
+
+PASS 3 Compilation: Object file "Factorial.j" created.
+
+$ java -jar lib/jasmin.jar Factorial.j
+Generated: Factorial.class
+
+$ java Factorial
+1 ! = 1
+2 ! = 2
+3 ! = 6
+4 ! = 24
+5 ! = 120
+6 ! = 720
+14 20 6 -3
+C or B
+j = 0
+j = 1
+j = 3
+j = 4
+applebanana true true true
+hey chat! hey chat! 
+SHOUT: tralalero
+
+done true
+(exit code 0)
